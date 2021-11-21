@@ -47,4 +47,5 @@ Las inscripciones para el desafío están abiertas desde el 16 de septiembre de 
 ÍNDICE (en elaboración)
 1. [Tutorial previo de TinkerCAD 3D block.](https://github.com/profesoratecno/Moon-Camp-Tutorial---ESPA-OL/wiki/1.-Tutorial-previo-Tinkercad-3D)
 2. [Módulo de aterrizaje lunar.](https://github.com/profesoratecno/Moon-Camp-Tutorial---ESPA-OL/wiki/2.-M%C3%B3dulo-de-aterrizaje-lunar.)
+[Recursos](https://github.com/profesoratecno/Moon-Camp-Tutorial---ESPA-OL/wiki/Recursos)
 
