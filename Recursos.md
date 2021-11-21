@@ -1,0 +1,1 @@
+[Recursos de descubrimiento del campamento lunar](https://mooncampchallenge.org/resources-discovery/)
