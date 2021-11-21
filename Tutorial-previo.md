@@ -1,0 +1,1 @@
+Previo, vamos a practicar con esta playlist: [Tinkercad 3D @Edu Gordos](https://www.youtube.com/playlist?list=PL8X0TwJN1ZanNI0XKPui21Mlvgic62VcL)
