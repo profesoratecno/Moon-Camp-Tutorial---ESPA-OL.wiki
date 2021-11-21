@@ -28,7 +28,9 @@ Las inscripciones para el desafío están abiertas desde el 16 de septiembre de 
 - No hay límite en la cantidad de equipos en los que puede participar un maestro o educador y una escuela o club.
 
 (1) Moon Camp Challenge está abierto en todo el mundo. En el marco del actual acuerdo de colaboración entre la ESA y la Fundación Airbus, si presenta la solicitud desde un Estado miembro de la ESA *, Eslovenia, Canadá, Lituania o Letonia, su equipo deberá cumplir las siguientes condiciones adicionales:
+
 • Al menos el 50% de los miembros del equipo deben ser ciudadanos de un Estado miembro de la ESA, Eslovenia, Canadá, Lituania o Letonia.
+
 • Cada miembro del equipo debe ser:
 - Matriculado en una escuela primaria o secundaria a tiempo completo ubicada en un Estado miembro de la ESA, Eslovenia o Canadá, Lituania o Letonia
 - o ser educado en casa (certificado por el Ministerio de Educación Nacional o autoridad delegada en un Estado miembro de la ESA, Eslovenia, Canadá, Lituania o Letonia)
